@@ -149,10 +149,16 @@ function displayContact() {
                       </div>
                       <div class="contact-actions">
                         <button class="contact-action call" title="Call">
-                          <i class="fas fa-phone"></i>
+                                               <a href="tel:${contactList[i].phone}">
+    <i class="fas fa-phone"></i>
+  </a>
+          
                         </button>
                         <button class="contact-action email" title="Email">
-                          <i class="fas fa-envelope"></i>
+                           <a href="mailto:${contactList[i].email}">
+    <i class="fas fa-envelope"></i>
+    
+  </a>
                         </button>
                        <button
   class="contact-action favorite"
@@ -203,7 +209,9 @@ function displayContact() {
                     <p>${contactList[i].phone}</p>
                   </div>
                   <button class="sidebar-call-btn favorites-call">
-                    <i class="fas fa-phone"></i>
+                                      <a href="tel:${contactList[i].phone}">
+    <i class="fas fa-phone"></i>
+  </a>
                   </button>
                 </div>
           `;
@@ -229,7 +237,9 @@ function displayContact() {
                     <p>${contactList[i].phone}</p>
                   </div>
                   <button class="sidebar-call-btn favorites-call">
-                    <i class="fas fa-phone"></i>
+                                      <a href="tel:${contactList[i].phone}">
+    <i class="fas fa-phone"></i>
+  </a>
                   </button>
                 </div>
           `;
@@ -357,10 +367,15 @@ function search() {
                       </div>
                       <div class="contact-actions">
                         <button class="contact-action call" title="Call">
-                          <i class="fas fa-phone"></i>
+                            <a href="tel:${contactList[i].phone}">
+    <i class="fas fa-phone"></i>
+  </a>
                         </button>
                         <button class="contact-action email" title="Email">
-                          <i class="fas fa-envelope"></i>
+                            <a href="mailto:${contactList[i].email}">
+    <i class="fas fa-envelope"></i>
+    
+  </a>
                         </button>
                         <button
                           class="contact-action favorite"
